@@ -215,6 +215,7 @@ run_test ../../android/p3s/ashmem_p3s
 run_test ./dontneed_refault_p3s
 run_test ../../exec/p3s/exec_env_p3s
 run_test ../../arm64/mte/p3s/mte_anon_p3s
+run_test ../../arm64/pauth/p3s/pac_mask_p3s
 run_test ../../exec/p3s/exec_user_args_p3s
 run_test ./file_cow_p3s
 run_test ./file_cow_refs_p3s.sh

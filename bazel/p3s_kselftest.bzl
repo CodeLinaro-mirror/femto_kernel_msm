@@ -70,6 +70,7 @@ _P3S_TEST_DIRS = [
     "alsa/p3s",
     "android/p3s",
     "arm64/mte/p3s",
+    "arm64/pauth/p3s",
     "bpf/p3s",
     "coredump/p3s",
     "dma/p3s",

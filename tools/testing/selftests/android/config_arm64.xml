@@ -169,6 +169,7 @@ SPDX-License-Identifier: GPL-2.0 OR Apache-2.0
         <option name="test-command-line" key="kselftest_mm_p3s_dontneed_refault_p3s" value="cd &ktest_dir;/mm/p3s; export TMPDIR=/data/local/tmp; ./dontneed_refault_p3s" />
         <option name="test-command-line" key="kselftest_exec_p3s_exec_env_p3s" value="cd &ktest_dir;/mm/p3s; export TMPDIR=/data/local/tmp; ../../exec/p3s/exec_env_p3s" />
         <option name="test-command-line" key="kselftest_arm64_mte_p3s_mte_anon_p3s" value="cd &ktest_dir;/mm/p3s; export TMPDIR=/data/local/tmp; ../../arm64/mte/p3s/mte_anon_p3s" />
+        <option name="test-command-line" key="kselftest_arm64_pauth_p3s_pac_mask_p3s" value="cd &ktest_dir;/mm/p3s; export TMPDIR=/data/local/tmp; ../../arm64/pauth/p3s/pac_mask_p3s" />
         <option name="test-command-line" key="kselftest_exec_p3s_exec_user_args_p3s" value="cd &ktest_dir;/mm/p3s; export TMPDIR=/data/local/tmp; ../../exec/p3s/exec_user_args_p3s" />
         <option name="test-command-line" key="kselftest_mm_p3s_file_cow_p3s" value="cd &ktest_dir;/mm/p3s; export TMPDIR=/data/local/tmp; ./file_cow_p3s" />
         <option name="test-command-line" key="kselftest_mm_p3s_file_cow_refs_p3s" value="cd &ktest_dir;/mm/p3s; export TMPDIR=/data/local/tmp; sh ./file_cow_refs_p3s.sh" />
