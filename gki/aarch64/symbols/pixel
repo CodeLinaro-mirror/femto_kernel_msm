@@ -610,6 +610,7 @@
   dev_set_name
   dev_vprintk_emit
   _dev_warn
+  disable_delayed_work
   disable_delayed_work_sync
   disable_irq
   disable_irq_nosync
