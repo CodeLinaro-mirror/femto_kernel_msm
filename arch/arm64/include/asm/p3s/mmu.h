@@ -5,6 +5,7 @@
 #include <linux/p3s/mm.h>
 #include <asm/memory.h>
 #include <asm/pgtable-hwdef.h>
+#include <asm/pointer_auth.h>
 #include <asm/processor.h>
 #include <asm/sysreg.h>
 
@@ -27,6 +28,13 @@ static inline unsigned long mm_tcr_geometry(const struct mm_struct *mm)
 static inline u64 mm_va_bits(const struct mm_struct *mm)
 {
 	return mm_is_p3s_4k(mm) ? VA_BITS_4KB : vabits_actual;
+}
+
+static inline unsigned long mm_user_pac_mask(const struct mm_struct *mm)
+{
+	u64 va_bits = mm_va_bits(mm);
+
+	return __ptrauth_user_pac_mask(va_bits);
 }
 
 static inline unsigned long mm_task_size(const struct mm_struct *mm)

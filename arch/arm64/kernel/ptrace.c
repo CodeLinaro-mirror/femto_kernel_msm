@@ -36,6 +36,7 @@
 #include <asm/fpsimd.h>
 #include <asm/gcs.h>
 #include <asm/mte.h>
+#include <asm/p3s/mmu.h>
 #include <asm/pointer_auth.h>
 #include <asm/stacktrace.h>
 #include <asm/syscall.h>
@@ -1253,7 +1254,7 @@ static int pac_mask_get(struct task_struct *target,
 	 * depending on TCR_EL1.TBID*, which we may make use of in future, so
 	 * we expose separate masks.
 	 */
-	unsigned long mask = ptrauth_user_pac_mask();
+	unsigned long mask = mm_user_pac_mask(target->mm);
 	struct user_pac_mask uregs = {
 		.data_mask = mask,
 		.insn_mask = mask,
