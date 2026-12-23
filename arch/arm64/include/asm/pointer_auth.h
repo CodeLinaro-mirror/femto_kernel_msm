@@ -14,7 +14,8 @@
  * The EL0/EL1 pointer bits used by a pointer authentication code.
  * This is dependent on TBI0/TBI1 being enabled, or bits 63:56 would also apply.
  */
-#define ptrauth_user_pac_mask()		GENMASK_ULL(54, vabits_actual)
+#define __ptrauth_user_pac_mask(va_bits)	GENMASK_ULL(54, (va_bits))
+#define ptrauth_user_pac_mask()		__ptrauth_user_pac_mask(vabits_actual)
 #define ptrauth_kernel_pac_mask()	GENMASK_ULL(63, vabits_actual)
 
 #define PR_PAC_ENABLED_KEYS_MASK                                               \
