@@ -433,6 +433,7 @@
   tasklist_lock
   __task_rq_lock
   task_rq_lock
+  task_work_add
   thermal_zone_device_register_with_trips
   thermal_zone_device_unregister
   thermal_zone_get_temp
